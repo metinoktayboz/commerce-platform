@@ -1,4 +1,4 @@
-package io.github.metinoktayboz.commerce.order.web;
+package io.github.metinoktayboz.commerce.order.web.dto;
 
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.Digits;
